@@ -1,0 +1,10 @@
+{
+  "model": "BAAI/bge-small-en-v1.5",
+  "n_questions": 999,
+  "recall@1": 0.8919,
+  "recall@3": 0.969,
+  "recall@5": 0.978,
+  "recall@10": 0.988,
+  "recall@20": 0.992,
+  "MRR": 0.9305
+}

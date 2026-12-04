@@ -1,0 +1,23 @@
+# environment and secrets
+venv/
+.venv/
+.env
+*.key
+*token*
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+
+# large or non-redistributable data (re-create with the scripts)
+data/raw/
+data/corpus/
+data/processed/rag_contexts_k10.jsonl
+indexes/
+logs/
+*.npy
+*.index
+
+# OS / editor
+.DS_Store
+Thumbs.db
