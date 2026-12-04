@@ -82,19 +82,7 @@ return slightly different distractors as PubMed changes.
 - PubMed abstracts are not redistributed here. The corpus is rebuilt with `phase3_fetch.py` through the
   NCBI E-utilities API (https://www.ncbi.nlm.nih.gov/books/NBK25501/).
 
-## Limitations
-
-One LLM, one benchmark, one embedding model, a 12k-document corpus; PubMedQA questions derive
-from paper titles, which inflates retrieval recall; the "shift toward no" explanation is a hypothesis;
-the k-sweep uses 300 questions (intervals about +/-5 points).
-
 ## Citation
 
-```
-[Authors]. Grounding Biomedical Answers in PubMed: How Much of Retrieval-Augmented
-Generation's Benefit Survives Without the Source Paper? [Conference], [Year].
-```
 
 ## License
-
-Code: MIT (see `LICENSE`). PubMedQA and PubMed content remain under their own terms.
