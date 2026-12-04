@@ -1,6 +1,6 @@
 # Grounding Biomedical Answers in PubMed: How Much of RAG's Benefit Survives Without the Source Paper?
 
-A controlled, low-resource study of Retrieval-Augmented Generation (RAG) on biomedical
+A controlled study of Retrieval-Augmented Generation (RAG) on biomedical
 question answering. We ask: **when the paper a question was written from is missing from the
 retrieved context, how much of RAG's benefit remains?**
 
